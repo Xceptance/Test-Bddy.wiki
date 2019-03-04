@@ -194,21 +194,21 @@ A full example and its output is shown below:
 
 ```java
 feature("Define a feature",
-	() -> scenario("Define a scenario",
-			  with("Custom Output")
-			  .given("Define a given step", () ->
-			  {
-					System.out.println("Given I define some step");
-			  })
-			  .when("Define a when step", data ->
-			  {
-					System.out.println("I define " + data);
-			  })
-			  .then("Define a then step", () ->
-			  {
-					System.out.println("I should see my own data");
-			  })
-	)
+    () -> scenario("Define a scenario",
+            with("Custom Output")
+            .given("Define a given step", () ->
+            {
+                System.out.println("Given I define some step");
+            })
+            .when("Define a when step", data ->
+            {
+                System.out.println("I define " + data);
+            })
+            .then("Define a then step", () ->
+            {
+                System.out.println("I should see my own data");
+            })
+    )
 ).test();
 ```
 
