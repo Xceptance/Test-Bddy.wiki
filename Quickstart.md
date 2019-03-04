@@ -185,7 +185,7 @@ The `OutlineDescriptor` returned by `withData` also supplies the step-methods. H
 During the execution, the steps are executed once for each test datum which is used as input for the Consumer. Hence, in case of the following definition, the parameter of the Consumer first is `firstDatum`and then during the second execution `secondDatum`.
 
 ```java
-withData(Object firstDatum, Object secondDatum)
+with(Object firstDatum, Object secondDatum)
 ```
 
 Since the input parameter of a Consumer is the only way to access the test datum, it must be used if the data needs to be accessed. Otherwise, a Runnable should be used to indicate that no test datum is needed for this step.
