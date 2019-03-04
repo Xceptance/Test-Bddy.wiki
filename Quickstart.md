@@ -5,9 +5,9 @@ In the following guide, you will learn how to use Test-Bddy to write BDD-style t
 Outline:
 * [First Steps](#firstStep)
 * [Defining a BDD Component](#Definitions)
- * [Defining a Step](#DefineStep)
- * [Defining a Scenario](#DefineScenario)
- * [Defining a Feature](#DefineFeature)
+  * [Defining a Step](#DefineStep)
+  * [Defining a Scenario](#DefineScenario)
+  * [Defining a Feature](#DefineFeature)
 * [Executing a Component](#Executing)
 * [Defining a Scenario Outline](#DefineScenarioOutline)
 * [Reporting](#reporting)
@@ -43,8 +43,8 @@ They each expect a description as first parameter. The second argument is a Runn
 ```java
 given("Define a given step", () ->
 {
-	// The step definition/behavior as code, for example
-   System.out.println("Given I define some step");
+    // The step definition/behavior as code, for example
+    System.out.println("Given I define some step");
 })
 ```
 
@@ -55,12 +55,11 @@ Hence, to add additional steps, they are appended with the dot notation as such:
 ```java
 given("Define a given step", () ->
 {
-	// The step definition/behavior as code, for example
-   System.out.println("Given I define some step");
+    System.out.println("Given I define some step");
 })
 .when("Define a when step", ) ->
 {
-	System.out.println("I define another step with the dot notation");
+    System.out.println("I define another step with the dot notation");
 })
 ```
 
@@ -79,10 +78,10 @@ Since the latter can be created with a static step-method, a scenario is defined
 
 ```java
 scenario("Define a Scenario",
-   given("Define a given step", () ->
-   {
-      System.out.println("Given I define some step");
-   })
+    given("Define a given step", () ->
+    {
+        System.out.println("Given I define some step");
+    })
 );
 ```
 <a name=DefineFeature>
@@ -101,12 +100,12 @@ Hence, a feature with only one scenario looks like the following:
 
 ```java
 feature("Define a feature",
-   () -> scenario("Define a Scenario",
+    () -> scenario("Define a Scenario",
             given("Define a given step", () ->
             {
-               System.out.println("Given I define some step");
+                System.out.println("Given I define some step");
             })
-         )
+        )
 );
 ```
 
@@ -114,18 +113,18 @@ And a feature with two scenarios as follows:
 
 ```java
 feature("Define a feature",
-   () -> scenario("Define a Scenario",
+    () -> scenario("Define a Scenario",
             given("Define a given step", () ->
             {
                ...
             })
-         ),
-   () -> scenario("Define another Scenario",
+        ),
+    () -> scenario("Define another Scenario",
             when("A test without preconditions is needed", () ->
             {
             	...
             })
-         )
+        )
 );
 ```
 
