@@ -195,7 +195,7 @@ A full example and its output is shown below:
 ```java
 feature("Define a feature",
 	() -> scenario("Define a scenario",
-			  withData("Custom Output")
+			  with("Custom Output")
 			  .given("Define a given step", () ->
 			  {
 					System.out.println("Given I define some step");
