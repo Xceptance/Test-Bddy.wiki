@@ -23,6 +23,23 @@ Hence, there is no separation between feature files and step definition.
 For this purpose, the keywords of the ubiquitous language Gherkin are repurposed as methods.
 
 To start using Test-Bddy, download the framework and add it as a dependency to a project.
+To use Test-Bddy with Maven, add the following lines to the pom.xml and replace the version with the current one:
+```xml
+<repositories>
+    <repository>
+        <id>xceptance-releases</id>
+        <url>https://lab.xceptance.de/nexus/content/repositories/releases/</url>
+    </repository>
+</repositories>
+<dependencies>
+    <dependency>
+        <groupId>com.xceptance</groupId>
+        <artifactId>test-bddy</artifactId>
+        <version>${test.bddy.version}</version>
+    </dependency>
+</dependencies>
+```
+
 Then create a class, i.e. `DefineFeature`.
 
 <a name="Definitions">
